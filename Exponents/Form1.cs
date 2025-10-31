@@ -8,11 +8,11 @@ using System.Text;
 using System.Windows.Forms;
 
 /**************************************
- * Name:
- * Date:
- * Description: A program using user-created method
- *              for the math function Square and Cube
- * Assistance:
+ * Name: Hannah Slaughter
+ * Date: October 31, 2025
+ * Description: A program using user-created methods
+ *              for the math functions Square and Cube
+ * Assistance: N/A
  *************************************/
 
 namespace Exponents
@@ -27,39 +27,51 @@ namespace Exponents
         private void xGoButton_Click(object sender, EventArgs e)
         {
             // STORAGE
+            int number, squared, cubed;
 
             // INPUT
+            number = int.Parse(xInputTextBox.Text);
 
             // PROCESS
-            /* calculate the square of the number and add it to the output - 
-             * do this with a method call that allows you to pass the number
-             * and then receive the answer */
-
-            /* calculate the cube of the number and add it to the output - 
-             * do this by creating a methd as in the squaring example above */
+            squared = Square(number);
+            cubed = Cube(number);
 
             // OUTPUT
-            // set the output to visible
+            xSquaredLabel.Text = "Squared: " + squared;
+            xCubedLabel.Text = "Cubed: " + cubed;
+            xSquaredLabel.Visible = true;
+            xCubedLabel.Visible = true;
 
-            // turn the Go button off
+            // Disable the Go button to prevent re-entry
+            xGoButton.Enabled = false;
         }
 
         public int Square(int num)
         {
-            // we will create this code in class
+            return num * num;
         }
 
         public int Cube(int num)
         {
-            // we will create this code in class
+            return num * num * num;
         }
 
         private void xResetButton_Click(object sender, EventArgs e)
         {
-            // the input and output text should be emptied
-            // turn the output to invisible
-            // turn the Go button back on
-        }
+            // Clear the input and output text
+            xInputTextBox.Clear();
+            xSquaredLabel.Text = "";
+            xCubedLabel.Text = "";
 
+            // Hide the output labels
+            xSquaredLabel.Visible = false;
+            xCubedLabel.Visible = false;
+
+            // Re-enable the Go button
+            xGoButton.Enabled = true;
+
+            // Set focus back to the input box
+            xInputTextBox.Focus();
+        }
     }
 }

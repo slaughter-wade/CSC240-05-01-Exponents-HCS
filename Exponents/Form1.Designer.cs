@@ -33,38 +33,44 @@
             this.xOutputLabel = new System.Windows.Forms.Label();
             this.xGoButton = new System.Windows.Forms.Button();
             this.xResetButton = new System.Windows.Forms.Button();
+            this.xCubedLabel = new System.Windows.Forms.Label();
+            this.xSquaredLabel = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // xInputTextBox
             // 
-            this.xInputTextBox.Location = new System.Drawing.Point(92, 45);
+            this.xInputTextBox.Location = new System.Drawing.Point(123, 55);
+            this.xInputTextBox.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.xInputTextBox.Name = "xInputTextBox";
-            this.xInputTextBox.Size = new System.Drawing.Size(100, 20);
+            this.xInputTextBox.Size = new System.Drawing.Size(132, 22);
             this.xInputTextBox.TabIndex = 0;
             // 
             // xInputLabel
             // 
             this.xInputLabel.AutoSize = true;
-            this.xInputLabel.Location = new System.Drawing.Point(92, 27);
+            this.xInputLabel.Location = new System.Drawing.Point(123, 33);
+            this.xInputLabel.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.xInputLabel.Name = "xInputLabel";
-            this.xInputLabel.Size = new System.Drawing.Size(85, 13);
+            this.xInputLabel.Size = new System.Drawing.Size(103, 16);
             this.xInputLabel.TabIndex = 3;
             this.xInputLabel.Text = "Enter an integer:";
             // 
             // xOutputLabel
             // 
             this.xOutputLabel.AutoSize = true;
-            this.xOutputLabel.Location = new System.Drawing.Point(102, 181);
+            this.xOutputLabel.Location = new System.Drawing.Point(136, 223);
+            this.xOutputLabel.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.xOutputLabel.Name = "xOutputLabel";
-            this.xOutputLabel.Size = new System.Drawing.Size(0, 13);
+            this.xOutputLabel.Size = new System.Drawing.Size(0, 16);
             this.xOutputLabel.TabIndex = 4;
             this.xOutputLabel.Visible = false;
             // 
             // xGoButton
             // 
-            this.xGoButton.Location = new System.Drawing.Point(105, 96);
+            this.xGoButton.Location = new System.Drawing.Point(140, 118);
+            this.xGoButton.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.xGoButton.Name = "xGoButton";
-            this.xGoButton.Size = new System.Drawing.Size(75, 67);
+            this.xGoButton.Size = new System.Drawing.Size(100, 82);
             this.xGoButton.TabIndex = 6;
             this.xGoButton.Text = "Go!";
             this.xGoButton.UseVisualStyleBackColor = true;
@@ -72,24 +78,44 @@
             // 
             // xResetButton
             // 
-            this.xResetButton.Location = new System.Drawing.Point(105, 212);
+            this.xResetButton.Location = new System.Drawing.Point(140, 261);
+            this.xResetButton.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.xResetButton.Name = "xResetButton";
-            this.xResetButton.Size = new System.Drawing.Size(75, 23);
+            this.xResetButton.Size = new System.Drawing.Size(100, 28);
             this.xResetButton.TabIndex = 7;
             this.xResetButton.Text = "Reset";
             this.xResetButton.UseVisualStyleBackColor = true;
             this.xResetButton.Click += new System.EventHandler(this.xResetButton_Click);
             // 
+            // xCubedLabel
+            // 
+            this.xCubedLabel.AutoSize = true;
+            this.xCubedLabel.Location = new System.Drawing.Point(196, 208);
+            this.xCubedLabel.Name = "xCubedLabel";
+            this.xCubedLabel.Size = new System.Drawing.Size(0, 16);
+            this.xCubedLabel.TabIndex = 8;
+            // 
+            // xSquaredLabel
+            // 
+            this.xSquaredLabel.AutoSize = true;
+            this.xSquaredLabel.Location = new System.Drawing.Point(139, 208);
+            this.xSquaredLabel.Name = "xSquaredLabel";
+            this.xSquaredLabel.Size = new System.Drawing.Size(0, 16);
+            this.xSquaredLabel.TabIndex = 9;
+            // 
             // Form1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(284, 262);
+            this.ClientSize = new System.Drawing.Size(379, 322);
+            this.Controls.Add(this.xSquaredLabel);
+            this.Controls.Add(this.xCubedLabel);
             this.Controls.Add(this.xResetButton);
             this.Controls.Add(this.xGoButton);
             this.Controls.Add(this.xOutputLabel);
             this.Controls.Add(this.xInputLabel);
             this.Controls.Add(this.xInputTextBox);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "Form1";
             this.Text = "Exponents Demo";
             this.ResumeLayout(false);
@@ -104,6 +130,8 @@
         private System.Windows.Forms.Label xOutputLabel;
         private System.Windows.Forms.Button xGoButton;
         private System.Windows.Forms.Button xResetButton;
+        private System.Windows.Forms.Label xCubedLabel;
+        private System.Windows.Forms.Label xSquaredLabel;
     }
 }
 
